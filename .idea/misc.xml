@@ -1,0 +1,43 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Passcode/app/src/main/res/layout/activity_main.xml" value="0.15670289855072464" />
+        <entry key="..\:/Passcode/app/src/main/res/layout/activity_passcode.xml" value="0.12708333333333333" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.2462962962962963" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/backspace.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/bg_circle.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/bg_circle_green.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/bg_circle_red.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/bg_circle_tran.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/ic_baseline_arrow_drop_down_24.xml" value="0.26614583333333336" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/ic_check_bold_24dp.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/ic_launcher_background.xml" value="0.2462962962962963" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/layout_selector_tran.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/lock.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/lock_bg_white.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/lockbg.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/rectan.xml" value="0.14375" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/drawable/ticl.xml" value="0.21875" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout-w1240dp/activity_login.xml" value="0.13018741633199465" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout-w936dp/activity_login.xml" value="0.67" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_create_password.xml" value="0.536" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_input_password.xml" value="0.33" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_layer3.xml" value="0.33" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_login.xml" value="0.17753623188405798" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_main.xml" value="0.33" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_passcode.xml" value="0.12708333333333333" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_pattern.xml" value="0.12708333333333333" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/activity_program.xml" value="0.264" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/dropdown.xml" value="0.1" />
+        <entry key="..\:/projects/Passcode/app/src/main/res/layout/selecteditem.xml" value="0.1" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_16" default="true" project-jdk-name="corretto-16" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>
